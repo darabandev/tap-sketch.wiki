@@ -17,7 +17,7 @@ Returns a Success or fail message.
 
 <br>
 
-### Delete - `DELETE /api/drawings/:id`
+### Delete - `DELETE /api/drawings/delete`
 
 **Body Parameters**
 | Parameter | Type | Description | Notes |
